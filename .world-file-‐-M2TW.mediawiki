@@ -1,6 +1,4 @@
-{{M2TW Modding Logo}} 
-{{TOC right}}
-==Overview==
+== Overview ==
 The '''.world''' file forms the major part of the information controlling each settlement or ambient [[Battle Map Buildings - M2TW|building in M2TW]].  The file contains details of the 3d structures making up each building, wall or other static object.  It is very closely interrelated to the [[.worldcollision]] file.
 
 The 3d game elements are grouped into:
@@ -296,8 +294,3 @@ This starts with the name of the .world (which is irrelevant) and then lists all
 Use [[IWTE]]  and hopefully you won't need to worry about too much of the stuff above!!!! 
 
 
-
-
-
-
-[[Category:M2TW Battle Map Modding]]
