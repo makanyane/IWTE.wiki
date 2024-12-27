@@ -1,5 +1,3 @@
-{{M2TW Modding Logo}} 
-[[File:Vanilla_aztec_city.png|right]]
 ==Overview==
 '''[[Battle map settlements - M2TW|Battle map settlements]], [[Techtree - M2TW|techtrees]] and [[Ambient Building - M2TW|ambient buildings]] in vanilla M2TW are controlled by the files in the data/settlements folder.  Each settlement, techtree or ambient building is known as a 'world', more than one 'world' can appear on the same battle map. [https://www.twcenter.net/forums/forumdisplay.php?2047-The-IWTE-Project IWTE] allows comprehensive alterations to be made to the buildings, terrain, vegetation distribution and settlement pathfinding, it requires any 3d models used to be in ms3d ([[Milkshape]]) format.'''
 
