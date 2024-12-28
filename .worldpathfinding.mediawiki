@@ -1,4 +1,3 @@
-{{M2TW Modding Logo}} 
 <big>'''The .worldpathfinding file is associated with [[Battle Map Buildings - M2TW|battle map buildings]] in M2TW and allows certain areas around a [[.world]] file to be blocked so troops cannot enter without a bridge/breach or on-wall deployment area.'''</big>  
 
 The .worldpathfinding file is used to block areas under buildings, walls and [[techtrees]] in settlements.  The .worldpathfinding file name and location are stored in the relevant .world file.
