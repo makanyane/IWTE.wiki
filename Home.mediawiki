@@ -1,7 +1,7 @@
 Welcome to the IWTE wiki!
 
-This is a fairly basic copy of back-up information for IWTE and M2TW building related information held on [TWC Wiki](https://wiki.twcenter.net/index.php?title=IWTE).
+This is a fairly basic copy of back-up information for IWTE and M2TW building related information held on [https://wiki.twcenter.net/index.php?title=IWTE TWC WIKI].
 
 The TWC wiki allows better categorisation and linking of information so it will remain the primary source.
 
-For up-to-date information on how to use the latest IWTE please see it's [github section](https://github.com/makanyane/IWTE/blob/main/README.md)
+For up-to-date information on how to use the latest IWTE please see IWTE's [https://github.com/makanyane/IWTE/blob/main/README.md github section]
