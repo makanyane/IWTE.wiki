@@ -1,7 +1,7 @@
 {{M2TW Modding Logo}} 
-Which settlement, techtree or ambient turns up in the game for each specific use is controlled by a '''.worldpkgdesc''' file.  Each [[.worldpkgdesc]] file calls one specific [[.world file - M2TW|.world]] file.
+Which settlement, techtree or ambient turns up in the game for each specific use is controlled by a '''.worldpkgdesc''' file.  Each [[.worldpkgdesc]] file calls one specific [[.world]] file.
 
-The [[.world file - M2TW|.world]] file's name and folder location that is specified inside the .worldpkgdesc file and other parameters can be amended with a [http://en.wikipedia.org/wiki/Hex_editor hex editor] or the [https://www.twcenter.net/forums/showthread.php?323503-IWTE-World-editing-%28General-Discussion%29 IWTE tool].  
+The [[.world]] file's name and folder location that is specified inside the .worldpkgdesc file and other parameters can be amended with a [http://en.wikipedia.org/wiki/Hex_editor hex editor] or the [https://www.twcenter.net/forums/showthread.php?323503-IWTE-World-editing-%28General-Discussion%29 IWTE tool].  
 
 A further explanation of how battlemap elements are loaded can be found on [[Battle Map Buildings - M2TW]]
 
