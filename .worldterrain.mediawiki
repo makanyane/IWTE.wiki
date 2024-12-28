@@ -1,4 +1,3 @@
-{{M2TW Modding Logo}} 
 '''The .worldterrain file primarily provides the height information for the battle map terrain under settlements and ambients.'''
 
 The file also applies merge values which influence the rate at which the terrain under the settlement blends with the surroundings.  The file also provides paths to the masks and textures applied to the area.   The path and name of the .worldterrain file to be used  is recorded <u>inside</u> the [[.world]] file.
@@ -32,4 +31,4 @@ NOTES:
 *The mask.textures can also be edited in IWTE's painter process called from the 'Image file editing' button at top left - this allows them to be viewed in conjunction with other .world features.
 *The micro.texture files are normally applied at a smaller scale to represent grass textures etc. on close-up viewing.   If you apply the textures over a large area you can end up seeing a distinct grid pattern.  If you don't need the detailed effect you can increase the scale used by adjusting the figure in the size column.
 
-[[Category:M2TW Battle Map Modding]]
+
