@@ -1,6 +1,4 @@
-==Overview==
 
- 
 '''The .worldcollision file contains the information that makes objects appear solid in the game, e.g. so siege weapon fire hits the structure instead of passing straight through.  It does not effect units being able to walk through buildings, as units can sometimes enter buildings, whether they are able to or not is defined in the [[.worldpathfinding]] file.
 
 
